@@ -1,0 +1,274 @@
+/* 🌼 Fondo elegante */
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(135deg, #fffde7, #fff59d, #fdd835, #fbc02d);
+  background-size: 300% 300%;
+  animation: fondoAnimado 10s infinite alternate;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* ✨ Caja principal */
+.container {
+  background: #ffffffdd;
+  padding: 40px 30px;
+  border-radius: 25px;
+  box-shadow: 0px 8px 30px rgba(0,0,0,0.2);
+  max-width: 550px;
+  animation: fadeIn 2s ease;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+/* 🌼 Título */
+.titulo {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3.2em;
+  color: #d17f00;
+  margin-bottom: 15px;
+  animation: bounceIn 2s ease;
+}
+
+/* 📝 Mensajes */
+.mensaje {
+  font-size: 1.2em;
+  color: #333;
+  margin-top: 10px;
+  line-height: 1.6em;
+  animation: fadeInUp 2s ease;
+}
+
+.nombre {
+  color: #fbc02d;
+  font-weight: bold;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+.sorpresa {
+  margin-top: 20px;
+  font-size: 1.1em;
+  color: #6d4c41;
+  animation: fadeInUp 3s ease;
+}
+
+/* 🎶 Reproductor elegante */
+.player {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.btn {
+  background: #fbc02d;
+  border: none;
+  border-radius: 50%;
+  font-size: 4em;
+  color: white;
+  cursor: pointer;
+  width: 90px;
+  height: 90px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  background: #f9a825;
+}
+
+#estadoMusica {
+  margin-top: 12px;
+  font-size: 1em;
+  color: #444;
+  font-style: italic;
+}
+
+/* 🌼 Flores cayendo */
+.flor {
+  position: absolute;
+  top: -10%;
+  font-size: 2em;
+  animation: caer 12s linear infinite;
+  opacity: 0.9;
+}
+
+/* 💌 Botón carta */
+.btn-carta {
+  margin-top: 20px;
+  background: #fbc02d;
+  color: #4e342e;
+  font-size: 1.2em;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.btn-carta:hover {
+  background: #ffeb3b;
+}
+
+/* Botón flores amarillas */
+.btn-flores-amarillas {
+  margin-top: 20px;
+  background-color: #ffeb3b;
+  color: #4e342e;
+  font-size: 1.1em;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.btn-flores-amarillas:hover {
+  background-color: #fbc02d;
+}
+
+/* ⏳ Loader */
+.loader {
+  margin: 20px auto;
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid #fbc02d;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: girar 1s linear infinite;
+}
+
+@keyframes girar {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* 📜 Carta */
+.carta {
+  margin-top: 25px;
+  background: #fff8e1;
+  border: 2px solid #fbc02d;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  animation: aparecer 0.8s ease;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.carta h2 {
+  font-family: 'Great Vibes', cursive;
+  color: #d17f00;
+  font-size: 1.8em;
+  margin-bottom: 10px;
+}
+
+.carta p {
+  font-size: 1em;
+  color: #4e342e;
+  line-height: 1.5em;
+  font-style: italic;
+}
+
+/* 📸 Collage de recuerdos */
+.collage {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  max-width: 950px;
+  margin-bottom: 40px;
+}
+
+.collage img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #fff;
+  padding: 6px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.collage img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.3);
+}
+
+/* Animaciones */
+@keyframes fondoAnimado {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+@keyframes caer {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(120vh) rotate(360deg); opacity: 0; }
+}
+
+@keyframes fadeIn { from {opacity:0} to {opacity:1} }
+@keyframes fadeInUp { from {opacity:0; transform:translateY(30px)} to {opacity:1; transform:translateY(0)} }
+@keyframes bounceIn { 0% {transform: scale(0)} 60% {transform: scale(1.2)} 100% {transform: scale(1)} }
+@keyframes aparecer { from {opacity:0; transform:scale(0.5)} to {opacity:1; transform:scale(1)} }
+
+/* Oculto */
+.oculto { display: none; }
+
+/* Contenedor flores amarillas */
+.flores-amarillas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 50;
+  display: none;
+}
+
+/* Animación flores amarillas */
+@keyframes caerFloresAmarillas {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+}
+
+.flores-amarillas .flower {
+  position: absolute;
+  top: -50px;
+  font-size: 2.5em;
+  opacity: 0.9;
+}
+/* 🌼 Lluvia de flores amarillas */
+.floresAmarillasContainer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* para que no interfiera con clics */
+  overflow: hidden;
+  z-index: 9999; /* encima de todo */
+}
+
+@keyframes caerFloresAmarillas {
+  0% { transform: translateY(-50px) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+}
+
+.flower {
+  position: absolute;
+  top: -50px;
+  pointer-events: none;
+}
+

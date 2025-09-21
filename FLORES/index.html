@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>🌼 Feliz 21 de Septiembre 🌼</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- Ionicons -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+  <!-- 🌼 Flores flotantes originales -->
+<!-- Contenedor para la lluvia de flores amarillas -->
+<div id="floresAmarillasContainer" class="floresAmarillasContainer oculto"></div>
+  <div class="flores"></div>
+
+  <!-- Contenedor principal -->
+  <div class="container">
+    <h1 class="titulo">🌼 Feliz 21 de Septiembre 🌼</h1>
+    <p class="mensaje">
+      Este detalle es para ti, <span class="nombre">Nadine <3</span>.  
+      Que tu día esté lleno de alegría, amor y flores amarillas. 💛✨
+    </p>
+    
+    <div id="sorpresa" class="sorpresa">
+      <p>💛🌼 Siempre deseo lo mejor para ti, con todo mi cariño. 🌼💛</p>
+    </div>
+
+    <!-- 🎶 Reproductor elegante -->
+    <div class="player">
+      <button id="playBtn" class="btn">
+        <ion-icon name="play-circle-outline"></ion-icon>
+      </button>
+      <span id="estadoMusica">Escucha tu canción 🎶</span>
+    </div>
+
+    <!-- 💌 Botón para abrir carta -->
+    <button class="btn-carta" onclick="mostrarCarta()">
+      💌 Ver mi carta especial
+    </button>
+
+    <!-- ✨ Botón para activar flores amarillas -->
+    <button class="btn-flores-amarillas" onclick="activarFloresAmarillas()">
+      ✨ Lluvia de Flores ✨
+    </button>
+
+    <!-- ⏳ Loader -->
+    <div id="loader" class="loader oculto"></div>
+
+    <!-- 📜 Carta -->
+    <div id="carta" class="carta oculto">
+      <h2>💌Para Ti</h2>
+      <p>
+        Le pido a Dios que por más que sea renegona, enojona,  
+        y a veces un poco (muy) orgullosa, para mí siempre será  
+        la más bella, perfecta y la única en mi corazón.  
+        Te ruego que la cuides mucho, así no sea conmigo...  
+      </p>
+    </div>
+  </div>
+
+  <!-- 📸 Collage de recuerdos -->
+  <div class="collage">
+    <img src="img1.jpg" alt="Recuerdo 1">
+    <img src="img2.jpg" alt="Recuerdo 2">
+    <img src="img3.jpg" alt="Recuerdo 3">
+    <img src="img4.jpg" alt="Recuerdo 4">
+    <img src="img5.jpg" alt="Recuerdo 5">
+    <img src="img6.jpg" alt="Recuerdo 6">
+    <img src="img7.jpg" alt="Recuerdo 7">
+    <img src="img8.jpg" alt="Recuerdo 8">
+    <img src="img9.jpg" alt="Recuerdo 9">
+    <img src="img10.jpg" alt="Recuerdo 10">
+    <img src="img11.jpg" alt="Recuerdo 11">
+  </div>
+
+  <!-- 🎶 Tu música local -->
+  <audio id="musica">
+    <source src="flores.mp3" type="audio/mpeg">
+    Tu navegador no soporta el audio.
+  </audio>
+
+  <!-- 🌸 Animación de flores amarillas -->
+  <div id="floresAmarillasContainer" class="flores-amarillas oculto"></div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+
+  <!-- 🌸 Animación de Flores Original -->
+  <div class="flowers">
+    <div class="flower"></div>
+    <div class="flower"></div>
+    <div class="flower"></div>
+    <div class="flower"></div>
+    <div class="flower"></div>
+    <div class="flower"></div>
+  </div>
+</body>
+</html>
